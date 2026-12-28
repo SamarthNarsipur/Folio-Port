@@ -69,3 +69,32 @@ body {
                     list-style-type: square;
                 }
 
+                .social-links {
+                    display: flex;
+                    gap: 80px;
+                    list-style:upper-roman;
+
+                }
+
+                .url-card {
+                    background-color: rgb(158, 212, 41);
+                    border: 3px solid black;
+                    padding: 10px;
+                    border-radius: 12px;
+                    transition: 0.3s;   
+                }
+
+                .url-card:hover {
+                    background-color: rgb(50, 207, 32);
+                    border-radius: 24px;
+                }
+
+                .links {
+                    padding: 20px;
+                    list-style-type: square;
+                    display: flex;
+                    gap: 80px;
+                    background-color: rgb(219, 108, 108);
+                    
+                }
+
