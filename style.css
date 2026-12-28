@@ -1,0 +1,51 @@
+body {
+                    background-color: rgba(118, 192, 0, 0.499);
+                    color: rgba(17, 0, 3, 0.722);
+                    font-family:'Courier New', Courier, monospace;
+                    max-width: 800px;
+                    margin: 40px auto;
+                    padding: 20px;
+                    line-height: 1.6;
+                }   
+
+                h1 {
+                    color: rgba(0,0,0);
+                    border-bottom: 2px solid rgba(0, 0, 0, 0.31);
+                    padding-bottom: 8px;
+                    font-size: 40px;
+                }
+
+                h2 {
+                    color: rgb(0, 48, 3);
+                }
+
+                a {
+                    color: rgb(41, 4, 4);
+                    text-decoration: none;
+                }
+
+                a:hover {
+                    text-decoration: underline;
+                }
+
+                p {
+                    font-size: 20px;
+                }
+
+                li {
+                    font-size: 21px;
+                }
+                .card {
+                    background-color: rgb(80, 226, 114);
+                    border: 5px solid rgb(132, 33, 33);
+                    border-radius: 15px;
+                    padding: 20px;
+                    margin-bottom: 20px;
+                    transition: 0.4s;
+                }
+                .card:hover {
+                    background-color: rgb(9, 161, 29);
+                    border-radius: 70px;
+                    border: 2px solid black;
+                }
+
