@@ -2,7 +2,7 @@ body {
                     background-color: rgba(118, 192, 0, 0.499);
                     color: rgba(17, 0, 3, 0.722);
                     font-family:'Courier New', Courier, monospace;
-                    max-width: 800px;
+                    max-width: 1000px;
                     margin: 40px auto;
                     padding: 20px;
                     line-height: 1.6;
@@ -47,5 +47,25 @@ body {
                     background-color: rgb(9, 161, 29);
                     border-radius: 70px;
                     border: 2px solid black;
+                }
+                .hero {
+                    text-align: center;
+                    background-color: rgb(54, 186, 34);
+                    border-radius: 23px;
+                    border: 1px solid black;
+                    padding: 12px;
+                    transition: 0.3s;
+                }
+                
+                .hero:hover {
+                    background-color:rgb(9, 161, 29);
+                    padding: 8px;
+                }
+
+                .hobby-box {
+                    border-left: 3px solid black;
+                    padding-left: 24px;
+                    background-color: rgb(143, 231, 61);
+                    list-style-type: square;
                 }
 
