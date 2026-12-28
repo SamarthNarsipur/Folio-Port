@@ -4,8 +4,14 @@ Umm, yes I know you are thinking "isn't if portfolio?" yes, but I love adding my
 ## What Is It?
 ### A Basic webpage which tells everything about me, I share my works and achievements here
 
+<img width="1917" height="902" alt="Screenshot 2026-12-29 002950" src="https://github.com/user-attachments/assets/8af5d8ac-aa84-4d3f-b9ab-0a8790f5d9d4" />
+
+
 ## How do I run it?
-### It has been hosted live on github pages. Just click on this link:-
+### It has been hosted live on github pages. Just click on this link:- https://samarthnarsipur.github.io/Folio-Port/
+
+<img width="1901" height="913" alt="Screenshot 2026-12-29 003718" src="https://github.com/user-attachments/assets/7a09ca2c-4561-46aa-967b-3b48aff46aee" />
+
 
 ## AI Disclosure
 ### 0% of the time has been accomplished thru AI, I just started learning css and code this one using my own knowledge...
