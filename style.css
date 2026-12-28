@@ -2,17 +2,17 @@ body {
                     background-color: rgba(118, 192, 0, 0.499);
                     color: rgba(17, 0, 3, 0.722);
                     font-family:'Courier New', Courier, monospace;
-                    max-width: 1000px;
-                    margin: 40px auto;
+                    max-width: 1200px;
+                    margin: 40px 0  auto;
                     padding: 20px;
-                    line-height: 1.6;
+                    line-height: 50px;
                 }   
 
                 h1 {
                     color: rgba(0,0,0);
                     border-bottom: 2px solid rgba(0, 0, 0, 0.31);
                     padding-bottom: 8px;
-                    font-size: 40px;
+                    font-size: 40px 0;
                 }
 
                 h2 {
@@ -55,6 +55,7 @@ body {
                     border: 1px solid black;
                     padding: 12px;
                     transition: 0.3s;
+                    margin-bottom: 80px;
                 }
                 
                 .hero:hover {
@@ -67,34 +68,64 @@ body {
                     padding-left: 24px;
                     background-color: rgb(143, 231, 61);
                     list-style-type: square;
+                    margin: 40px 0;
                 }
 
                 .social-links {
                     display: flex;
-                    gap: 80px;
-                    list-style:upper-roman;
+                    gap: 15px;
+                    list-style:none;
+                    margin: 40px 0;
 
                 }
 
                 .url-card {
-                    background-color: rgb(158, 212, 41);
+                    background-color: rgb(56, 234, 16);
                     border: 3px solid black;
                     padding: 10px;
                     border-radius: 12px;
                     transition: 0.3s;   
+                    margin: 40px 0;
                 }
 
                 .url-card:hover {
                     background-color: rgb(50, 207, 32);
                     border-radius: 24px;
+                    margin: 40px 0;
                 }
 
                 .links {
-                    padding: 20px;
                     list-style-type: square;
                     display: flex;
-                    gap: 80px;
-                    background-color: rgb(219, 108, 108);
+                    gap: 100px;
+                    background-color: rgb(128, 224, 128);
+                    flex-wrap: wrap;
                     
                 }
+
+                .reach {
+                    background-color: rgb(88, 241, 71);
+                    border: 2px solid green;
+                    border-radius: 12px;
+                    padding: 20px;
+                    margin: 40px 0;
+                }
+
+                .me {
+                    background-color: rgba(59, 245, 17, 0.51);
+                    border: 3px solid olive;
+                    margin-top: 80px 0;
+                    padding: 10px;
+                }
+
+                body {
+    background-color: rgba(118, 192, 0, 0.499);
+    background-image: 
+        radial-gradient(rgba(0, 48, 3, 0.45) 2px, transparent 2px),
+        linear-gradient(45deg, transparent 48%, rgba(0, 48, 3, 0.25) 49%, rgba(0, 48, 3, 0.25) 51%, transparent 52%),
+        linear-gradient(-45deg, transparent 48%, rgba(0, 48, 3, 0.25) 49%, rgba(0, 48, 3, 0.25) 51%, transparent 52%);
+    background-size: 40px 40px;
+    background-position: 20px 20px, 0 0, 0 0;
+}
+
 
