@@ -22,7 +22,14 @@ In this web page, I shared basic information of myself because having an open so
 <img width="1901" height="913" alt="Screenshot 2026-12-29 003718" src="https://github.com/user-attachments/assets/7a09ca2c-4561-46aa-967b-3b48aff46aee" />
 
 ## Demo
-- live https://samarthnarsipur.github.io/Folio-Port/ 
+- live https://samarthnarsipur.github.io/Folio-Port/
+
+## My Experience making it 
+### What was hard? - So, I just started learning CSS (style.css) for this project because I knew only HTML before this. So finding all the properties of an Item was really challenging and mostly it was always tweaking something and again changing it a 100times and then I make a minor change in something else and AGAIN HERE I AM changing the old one to match the looks of the new one again! I really Have to learn styling ^_^
+
+### What am I proud of? - I never knew CSS coding before this project! This project made me study and learn CSS properly and I applied whatever I knew into this project!
+
+### What would I do next? - I will add a lot of pictures and add functional buttons to the webpage using script.js to make it better! 
 
 
 ## AI Disclosure
